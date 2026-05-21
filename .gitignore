@@ -1,0 +1,29 @@
+# User configuration (private — contains your Dropcontact API key)
+config.yaml
+
+# Generated shortlists (often confidential client data)
+output/
+*.xlsx
+!skill/templates/*.xlsx
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
